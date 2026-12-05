@@ -1,0 +1,47 @@
+{
+  "schema": "synth.semantic-bookmarks/v1",
+  "items": [
+    {
+      "id": "apc-rytidosperma-caespitosum",
+      "url": "https://id.biodiversity.org.au/node/apni/2900814",
+      "kind": "page",
+      "title": "APC/APNI taxon concept - Rytidosperma caespitosum"
+    },
+    {
+      "id": "gbif-rytidosperma-caespitosum",
+      "url": "https://www.gbif.org/species/4136604",
+      "kind": "page",
+      "title": "GBIF - Rytidosperma caespitosum (Gaudich.) Connor & Edgar"
+    },
+    {
+      "id": "ala-rytidosperma-caespitosum",
+      "url": "https://bie.ala.org.au/search?q=Rytidosperma+caespitosum",
+      "kind": "page",
+      "title": "ALA species page search - Rytidosperma caespitosum"
+    },
+    {
+      "id": "vicflora-rytidosperma-caespitosum",
+      "url": "https://vicflora.rbg.vic.gov.au/flora/search?q=Rytidosperma+caespitosum",
+      "kind": "page",
+      "title": "VicFlora - Rytidosperma caespitosum"
+    },
+    {
+      "id": "plantnet-rytidosperma-caespitosum",
+      "url": "https://plantnet.rbgsyd.nsw.gov.au/cgi-bin/NSWfl.pl?page=nswfl&lvl=sp&name=Rytidosperma+caespitosum",
+      "kind": "page",
+      "title": "PlantNET (NSW Flora) - Rytidosperma caespitosum"
+    },
+    {
+      "id": "austraits-rytidosperma-caespitosum",
+      "url": "https://austraits.org/",
+      "kind": "page",
+      "title": "AusTraits plant trait database (height, leaf, seed traits)"
+    },
+    {
+      "id": "ala-occurrences-rytidosperma-caespitosum",
+      "url": "https://api.ala.org.au/occurrences/occurrences/search?q=taxon_name:%22Rytidosperma%20caespitosum%22&pageSize=0&facets=stateProvince",
+      "kind": "rest",
+      "title": "ALA occurrence facets by state"
+    }
+  ]
+}
