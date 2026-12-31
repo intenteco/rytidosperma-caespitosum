@@ -16,7 +16,7 @@
 @prefix organ: <urn:qualia:taxon:rytidosperma_caespitosum:organ:> .
 
 qualia:rytidosperma_caespitosum a dwc:Taxon ;
-    owl:sameAs <did:q42:taxon:rytidosperma_caespitosum> , <did:q42:taxon:rytidosperma-caespitosum> ;
+    qualia:hasQualifiedIdentifier <did:q42:taxon:rytidosperma_caespitosum> , <did:q42:taxon:rytidosperma-caespitosum> ;
     rdfs:label "Common Wallaby Grass"@en , "Rytidosperma caespitosum (Gaudich.) Connor & Edgar"@la ;
     dwc:kingdom "Plantae" ;
     dwc:scientificName "Rytidosperma caespitosum (Gaudich.) Connor & Edgar" ;
@@ -31,7 +31,7 @@ qualia:rytidosperma_caespitosum a dwc:Taxon ;
     q42:morphologyStatus "registry-estimate-unverified" ;
     dwc:taxonConceptID <https://id.biodiversity.org.au/node/apni/2900814> ;
     q42:alaMatch "Rytidosperma caespitosum [species/exactMatch/None]" ;
-    owl:sameAs <https://www.gbif.org/species/4136604> ;
+    qualia:hasQualifiedIdentifier <https://www.gbif.org/species/4136604> ;
     q42:alaOccurrenceRecords "26071"^^xsd:integer ;
     q42:alaOccurrenceRecordsIn [ q42:stateProvince "New South Wales" ; q42:count "8061"^^xsd:integer ] ;
     q42:alaOccurrenceRecordsIn [ q42:stateProvince "Victoria" ; q42:count "7389"^^xsd:integer ] ;

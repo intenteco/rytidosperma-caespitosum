@@ -58,7 +58,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 248360,
-    "path": "\\\\?\\C:\\github\\synth\\target-prod\\runs\\rytidosperma-caespitosum-16g-20261120-225542-974-2be378\\rytidosperma-caespitosum.10d",
+    "path": "\\/?/<workspace>/synth\\target-prod\\runs\\rytidosperma-caespitosum-16g-20261120-225542-974-2be378\\rytidosperma-caespitosum.10d",
     "sha256": "f44e95a0b4b881f9b14fee45028f223a175fc5c7705e2c485cd77ec4f000e584"
   },
   "textures": {

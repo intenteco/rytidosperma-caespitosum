@@ -6,7 +6,7 @@
 @prefix member: <urn:qualia:member:rytidosperma-caespitosum:> .
 
 qualia:rytidosperma_caespitosum a dcat:Dataset ;
-    owl:sameAs <did:q42:taxon:rytidosperma_caespitosum> , <did:q42:taxon:rytidosperma-caespitosum> ;
+    qualia:hasQualifiedIdentifier <did:q42:taxon:rytidosperma_caespitosum> , <did:q42:taxon:rytidosperma-caespitosum> ;
     dct:title "Rytidosperma caespitosum (Gaudich.) Connor & Edgar (Common Wallaby Grass) Hypermedia Dataset"@en ;
     dct:publisher <https://github.com/intenteco> ;
     dct:license <https://spdx.org/licenses/CC-BY-4.0.html> ;
