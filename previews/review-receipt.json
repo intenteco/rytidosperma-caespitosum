@@ -42,7 +42,7 @@
         0.40824830532073975
       ]
     },
-    "materials": "canonical-MAT1",
+    "materials": "canonical-MAT5",
     "normals": "authored",
     "requested_camera_distance": 1.8431429862976074,
     "screen_space_ao_available": true,
@@ -60,19 +60,21 @@
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 541504,
-    "path": "\\\\?\\C:\\synth-output\\scratch\\ecointent_stage\\rytidosperma-caespitosum\\subd\\export\\rytidosperma-caespitosum-pbr.10d",
-    "sha256": "a883dcb1a3d03226406bfe0dc774d874c715d5ee1838252616e69aca68ef096f"
+    "bytes": 549760,
+    "path": "\\\\?\\C:\\github\\eco-intent\\rytidosperma-caespitosum\\dist\\rytidosperma-caespitosum-pbr.10d",
+    "sha256": "9386430c6d95382eed92110850e2db352b334b565b4956501ad6760c0f955b2c"
   },
   "textures": {
-    "auto_discovered": false,
+    "asset_key": "outputs/rytidosperma-caespitosum-pbr.10d",
+    "auto_discovered": true,
+    "hmc_path": "\\\\?\\C:\\github\\eco-intent\\rytidosperma-caespitosum\\dist\\rytidosperma-caespitosum.hmc",
+    "hmc_sha256": "5bcfa6bf5485f4189ab95604f861114482275af98d0182fc36addf518e082ac9",
     "requested": 0,
-    "resident": 0,
-    "status": "no external MAT4 textures referenced"
+    "resident": 0
   },
   "views": [
     {
-      "bytes": 4823023,
+      "bytes": 689074,
       "camera_distance_applied": 1.8431429862976074,
       "camera_distance_requested": 1.8431429862976074,
       "camera_pitch": 0.2800000011920929,
@@ -83,12 +85,12 @@
       ],
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
-      "height": 2048,
-      "sha256": "4fbb3fa6646314039f7405fbdace284355b672dff727f8aafc1e9f82306e00b2",
-      "width": 2048
+      "height": 768,
+      "sha256": "4ca31dd274bf55fea6cbd485be0c80514ab5ed0464958332f523de7eeb08dd8f",
+      "width": 768
     },
     {
-      "bytes": 4795049,
+      "bytes": 683212,
       "camera_distance_applied": 1.8431429862976074,
       "camera_distance_requested": 1.8431429862976074,
       "camera_pitch": 0.11999999731779099,
@@ -99,12 +101,12 @@
       ],
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
-      "height": 2048,
-      "sha256": "574397771c5a5a7b17544f2eeaeb5e251c70092313808368fc82ca856a2ca8e7",
-      "width": 2048
+      "height": 768,
+      "sha256": "3d1a47b24d5b162fcec0ab13135d9263d7776ead894c189faf81b642ba309ff8",
+      "width": 768
     },
     {
-      "bytes": 4816924,
+      "bytes": 689179,
       "camera_distance_applied": 1.8431429862976074,
       "camera_distance_requested": 1.8431429862976074,
       "camera_pitch": 0.11999999731779099,
@@ -115,9 +117,9 @@
       ],
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
-      "height": 2048,
-      "sha256": "24c9973f843b625beeba67aca829cfa6de2e7488e524a637f52fc63206b3ee64",
-      "width": 2048
+      "height": 768,
+      "sha256": "2d53999c9af767e044acc650caf10e23556ba0387f16ba2d51129274a2319b59",
+      "width": 768
     }
   ]
 }
