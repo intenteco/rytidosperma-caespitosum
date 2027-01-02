@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 549760,
-    "path": "\\\\?\\C:\\github\\eco-intent\\rytidosperma-caespitosum\\dist\\rytidosperma-caespitosum-pbr.10d",
+    "path": "rytidosperma-caespitosum/dist/rytidosperma-caespitosum-pbr.10d",
     "sha256": "9386430c6d95382eed92110850e2db352b334b565b4956501ad6760c0f955b2c"
   },
   "textures": {
     "asset_key": "outputs/rytidosperma-caespitosum-pbr.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\eco-intent\\rytidosperma-caespitosum\\dist\\rytidosperma-caespitosum.hmc",
+    "hmc_path": "rytidosperma-caespitosum/dist/rytidosperma-caespitosum.hmc",
     "hmc_sha256": "5bcfa6bf5485f4189ab95604f861114482275af98d0182fc36addf518e082ac9",
     "requested": 0,
     "resident": 0
